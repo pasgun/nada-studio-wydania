@@ -1,16 +1,16 @@
 {
- "wersja": "19.73",
- "data": "2026-12-04 12:35",
- "plik": "silnik-19.73.zip",
- "sha256": "6a90bd6a3dd75d83d9c7fd8edb1dbaee190fa4e4a587c3808f24649f084ec0b8",
- "rozmiar": 3937856,
+ "wersja": "19.74",
+ "data": "2026-12-04 12:44",
+ "plik": "silnik-19.74.zip",
+ "sha256": "682bac335f4897885e4c445cceb828eaf26c95e3016f18c0cf5188ff2c10406f",
+ "rozmiar": 3938562,
  "apka_min": "1.0.0",
  "odciski": {
   "pip": "a0220103bb5453778c5c172beb5a6bea861242aba109e67ca718d191bab2a88d",
   "npm_animacje": "6ab06082a4d919222baaca09052ad5d4febcd097722d679aa689204e48816871",
   "npm_psd": "a81115dd7fceaae3841b73512578e85925e7661ceb22c1fb20a98006d08579d0",
   "npm_ruch": "3cddeb9571522c7b6e6f347a1904f975cbb1062b4f354d34c9b495f3aa1bfec5",
-  "panel_adobe": "6f40b2bcf9b73040e5ba91c8a65137a76a7506162a8b663e9c9aaa507d656b82",
+  "panel_adobe": "0f168609f1c353cce8bfb5afd2d046010f679e8be7a90e6a6cdeb31948be7d94",
   "davinci": "0150ecc7497408e734e654a8ec48699d57d1f3b28899b6fc618769f1f9bac3b8"
  },
  "pliki": {
@@ -173,7 +173,7 @@
   "AGENTS.md": "5fafbafbbc9977be729e2865cdf9ec8476183650a4aa3db485f10682a849fcb6",
   "CLAUDE.md": "ca7428c5988c98a4ff44057bcb4b2c0b54e3f568de3f7d37b3271611bb7b482f",
   "GEMINI.md": "ad3a06bfcff6e190b9afc7f1987b01eecad798b8584aa090b72994432433c95f",
-  "WERSJA.txt": "e54b2fbe180b7cfa16eeda6895361dfa605474d180119e41ec52a41c96e534eb",
+  "WERSJA.txt": "768bcfb90e569701a6798e24f73aba049f89d4d72c8b22c053631a9ffaf8eaaa",
   "davinci/CZYTAJ.txt": "c0992456f22d80b25ce2810bf4df4c60442c61a4bd76c34a6dd6f966f76e6ce1",
   "davinci/skrypty/Napisy SRT.lua": "e72d6d10e8a16c06025723b89d3725211cfc9e0815d82c8b659745390879f390",
   "davinci/skrypty/Tnij cisze i wpadki.lua": "704d6eb599ca8a75c62810c3c96d4b7d2d4c7c0bac9b2a50cb47220ae7b746bb",
@@ -510,12 +510,12 @@
   "premiere/.debug": "f4107daa16ebb7c5c0fcc077998e2c4786ffe340e69fcc1f43cbc6a5872a78c6",
   "premiere/CSXS/manifest.xml": "b56df67964c72c205bc5f7d8c7f31ea5fed61ef4b77e01c6f8f759ce05c1cb1c",
   "premiere/fonty_systemu.js": "7ce2c5c7776890b62198a852ea9ccda5d13e4b670c0d2018a765f071d6adddea",
-  "premiere/host/host.jsx": "b3d118329375072f310aed7e3aafb6e485b1ce5ebcf9c0e860043e3a28b518ad",
+  "premiere/host/host.jsx": "216e693f0e3cda82635e245d61b51832ef24aae2fda836062c0da766d567428f",
   "premiere/index.html": "0ab7170827f14bf7bcba3908c68f56e7751f21fd989138f728e1e00a508bf27f",
   "premiere/kolor.js": "fbeb7c47fddf4c4953ca9b9ce6b17d0421cbeb99a549886415429546852ff32b",
   "premiere/limiter_glos.json": "a01d9d857bc2c17230ebccfde161200747d0444be1d36f0acc05e76a3f2d5a1b",
   "premiere/mastering_make_room.json": "dbb8cf4be6f576d894c62ae0387666b96962f55d9b034ce2febc2994a9aee6b2",
-  "premiere/panel.js": "07ace7d46ca404bc43884f20a3f94f1085a362b3a3e86874e559b08d76bd82c4",
+  "premiere/panel.js": "228041061a63ec58ce3ca25c7fdf62064c1499c770d75929bcd2b5a21ea84aba",
   "premiere/pisownia.js": "2e4f518ff45dba405c290dea62a0662f7a7c258065cfe0188da4cb1a88b4da51",
   "premiere/ruch_natywny.js": "778bf40548bb1d0268c90b6bd32d7feba862f879222f06f392e70e008a2f8137",
   "requirements.txt": "f948410896ce1d7fd57b36d2a2aec787e8a4558ddf5fdf42c0f0b61d6e12ba46",
@@ -528,13 +528,6 @@
   "zasady/montaz.md": "781df2b3c622bb53dc688612dbe8d2d96cb6f1924d4487456a9e4959c0694fd0"
  },
  "zmiany": [
-  "Napisy trafiają w lektora: Whisper doklejał ciszę albo muzykę przed zdaniem do pierwszego słowa, więc napis wyskakywał za wcześnie, a po ręcznym przesunięciu reszta się spóźniała. Teraz takie słowo dostaje prawdziwy start, żadne słowo nie zaczyna się przed klipem z głosem na osi, a gdy Premiere nie odda dźwięku osi, do rozpoznania mowy idzie sam głos bez muzyki (Epidemic, Artlist, folder Muzyka)",
-  "Panel szuka presetu WAV także w nowych folderach Premiere 2027 i zapisuje w _system\\panel\\bledy.txt, gdzie szukał, jeśli go nie znajdzie",
-  "Wybór fontu w panelu Premiere: kliknięcie w pole fontu otwiera listę wszystkich fontów zainstalowanych na komputerze, fontów klienta i fontów Google, każdy napisany swoim krojem, z szukajką i strzałkami. Obok lista prawdziwych wariantów tej rodziny (także np. „SemiBold Condensed”). Działa w napisach, animacjach, szablonach i w edycji szablonów .mogrt (font Google wybrany do szablonu instaluje się sam)",
-  "Napisy: zakładka „Ruch” z animacją wejścia (zanik, wjazd z dołu, z rozmycia, skala, wysuw spod linii, słowo po słowie, maszyna do pisania) i wyjścia, z czasem; ruch widać na żywo w podglądzie i po najechaniu na kartę stylu",
-  "Napisy: „Więcej” w zakładce Wygląd: wyrównanie i miejsce w poziomie, odstęp liter i linii, liczba linii, przygaszenie słów, tło i kształt pod wypowiadanym słowem, obrys, cień i tło pod tekstem z kolorami",
-  "16 nowych minimalistycznych stylów napisów z ruchem (Cichy, Rozstrzelony, Wysuw spod linii, Słowo po słowie, Maszyna do pisania, Kinowy, Dolny blok, Z lewej, Białe karteczki, Elegancki szeryf i inne)",
-  "Napisy kinetyczne (grupa „Kinetyczne”, 8 stylów): duże słowa w rytm mowy, każdy fragment w innym układzie (stos, bohater, linia, rozsuń, kaskada, ramka), najważniejsze słowo w kolorze wyróżnienia; wybór układów, tempa i przyciemnienia w zakładce Ruch. Każdy fragment to osobny klip, tekst poprawiasz na liście jak w zwykłych napisach",
-  "Napisy na kawałek osi: „Cała sekwencja”, „Między punktami In i Out” albo „Pod zaznaczonym klipem”; rozpoznawana jest wtedy tylko mowa z tego kawałka (szybciej)"
+  "Panel sam prosi Premiere o ustawienie eksportu WAV i zapisuje je sobie (_system\\panel\\nada_wav.epr), więc do napisów, cięcia ciszy i asystenta audio zawsze bierze dźwięk prosto z osi, także w Premiere 2027, bez szukania ustawień po folderach"
  ]
 }
