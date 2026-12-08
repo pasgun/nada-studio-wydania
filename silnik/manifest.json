@@ -1,16 +1,16 @@
 {
- "wersja": "19.81",
- "data": "2026-12-09 00:14",
- "plik": "silnik-19.81.zip",
- "sha256": "5a7679580c1662ed46d2f5b17035b791f438d089eb3464a3d4be4ff625298e02",
- "rozmiar": 4131872,
+ "wersja": "19.82",
+ "data": "2026-12-09 00:37",
+ "plik": "silnik-19.82.zip",
+ "sha256": "345a327e361e66f8523a25448eefcf9199648048ea213cae8b2329bae88f6b32",
+ "rozmiar": 4133833,
  "apka_min": "1.0.0",
  "odciski": {
   "pip": "a0220103bb5453778c5c172beb5a6bea861242aba109e67ca718d191bab2a88d",
   "npm_animacje": "6ab06082a4d919222baaca09052ad5d4febcd097722d679aa689204e48816871",
   "npm_psd": "a81115dd7fceaae3841b73512578e85925e7661ceb22c1fb20a98006d08579d0",
   "npm_ruch": "3cddeb9571522c7b6e6f347a1904f975cbb1062b4f354d34c9b495f3aa1bfec5",
-  "panel_adobe": "0fda308b00b8980639f4b12ae265a3f46410c09d405bcfd78822d78564b1e29f",
+  "panel_adobe": "5b7d936214ec34fe512493f258fd6e117a833929c1fad0a9fed507acc410f38e",
   "davinci": "0402b9823c0fd90558f120c5c4e52c2fa9fe5dcb980085ecaa9e285bb724fd0c"
  },
  "pliki": {
@@ -173,7 +173,7 @@
   "AGENTS.md": "5fafbafbbc9977be729e2865cdf9ec8476183650a4aa3db485f10682a849fcb6",
   "CLAUDE.md": "3a27b11d110796dba24076aa16efda5296e760c5d5f0d729e21fb52653840c64",
   "GEMINI.md": "ad3a06bfcff6e190b9afc7f1987b01eecad798b8584aa090b72994432433c95f",
-  "WERSJA.txt": "9befa8ccd787adc368d7c137a5a81793ffa6f71033a670e300efcf12588821c0",
+  "WERSJA.txt": "5b5ed7637aec5bbef939df91c214cd3c14185d5761c1f52eb7cdb8cdaa1b3559",
   "davinci/CZYTAJ.txt": "c0992456f22d80b25ce2810bf4df4c60442c61a4bd76c34a6dd6f966f76e6ce1",
   "davinci/fusion/dzwiek_na_miejscu.py": "950170a0ad958426fd48b1789d6dc292850bce2ae8b7896c88be1389bd49b182",
   "davinci/fusion/efekty/Nada Ruch klipu.setting": "478f88c6981a9a4bacb131f670426d430818a48ef62860b6aaca7fb7dbc769a7",
@@ -267,7 +267,7 @@
   "narzedzia/lektor.py": "3d7b427b96f9f9c18d550ccaca7c76eedcf19365bdd150d180e16ba013d4acfb",
   "narzedzia/limity.py": "67c4ac74305304d92448c1378c2db0038c90bbd462dcd33adbf8acb34bf527cc",
   "narzedzia/marka.py": "1e4b7464e600d7b3788841de1eda1ae03fa13987a749be4f91b87da4c0025f09",
-  "narzedzia/mcp_studio.py": "dcfc92fa8583ce281a8c08c7be3324106602a00baeb30a86c601cf4393b0957a",
+  "narzedzia/mcp_studio.py": "de76edbc7a0cc1d2e393c459a9abf950d693388520c30e74ba465cd0ea539a26",
   "narzedzia/miniatury.py": "26b6100af387d94028d20d3cff58c206f91e90fca6f4c13f16ec9fed8b51cd5e",
   "narzedzia/modele/CZYTAJ.txt": "8bcd118956e7bbd399585860c5bcf2fc59e34b8a5e3f2b93da534027ec7190e7",
   "narzedzia/modele/twarze_yunet.onnx": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
@@ -294,7 +294,7 @@
   "narzedzia/podcast_odcinek.py": "5855863c1f2d03270963ce201eb9fbd10db4d70cdb18b998e3c3a6c9554b7e18",
   "narzedzia/porzadek.py": "f7cb3eb2551efa93300785d77c5b60c4c0099d60d72d4bbb8d2d3c8290e10583",
   "narzedzia/postep.py": "24b4781e6a1c867ab8b21f36264ff56a21cf04107a4ac5ea45793650c9dc0850",
-  "narzedzia/premiere.py": "b98e57ebc085c29706d5f4568ea4486cd0f3ccc949db47f62399556a223b0532",
+  "narzedzia/premiere.py": "845d1f9d4647a454b9151aedce4bc12868630a0357a6a169ea02bde02426cfef",
   "narzedzia/prompty/wpadki.md": "25b75898afd8daa65fafab79f83c53dbe674bcc391693513dff9ade1049aa0b7",
   "narzedzia/psd/package-lock.json": "172b0e64399b63221569d4434965a5246370ba3d291d07092039ac77100f894f",
   "narzedzia/psd/package.json": "2c3877a446d7bec3eea810838e7985c2505d4fd1e089096c71777153602ed489",
@@ -542,12 +542,12 @@
   "premiere/.debug": "f4107daa16ebb7c5c0fcc077998e2c4786ffe340e69fcc1f43cbc6a5872a78c6",
   "premiere/CSXS/manifest.xml": "b56df67964c72c205bc5f7d8c7f31ea5fed61ef4b77e01c6f8f759ce05c1cb1c",
   "premiere/fonty_systemu.js": "7ce2c5c7776890b62198a852ea9ccda5d13e4b670c0d2018a765f071d6adddea",
-  "premiere/host/host.jsx": "9ba0c439694d470ae193c0f4d4f4faeaca9e9a04b7bc5d8d0cb8656b88324482",
+  "premiere/host/host.jsx": "85dc9fa4d9dff379c343cd2c49affadc4b863959d38df4619778498c2febdf1a",
   "premiere/index.html": "fbc57d19b5ba229f8e87091c94a4073fe4678cf89bb158d0f65f76bb5fc76328",
   "premiere/kolor.js": "fbeb7c47fddf4c4953ca9b9ce6b17d0421cbeb99a549886415429546852ff32b",
   "premiere/limiter_glos.json": "a01d9d857bc2c17230ebccfde161200747d0444be1d36f0acc05e76a3f2d5a1b",
   "premiere/mastering_make_room.json": "dbb8cf4be6f576d894c62ae0387666b96962f55d9b034ce2febc2994a9aee6b2",
-  "premiere/panel.js": "12d57109a7483b796d9e90ce17bd9529272da3f2705ffb8f688cc5e0ff98109e",
+  "premiere/panel.js": "0aa0fcab6e9700343b3819431c2317656a1d99e2abb22292d3d160d9ef8e9bc3",
   "premiere/pisownia.js": "2e4f518ff45dba405c290dea62a0662f7a7c258065cfe0188da4cb1a88b4da51",
   "premiere/ruch_natywny.js": "778bf40548bb1d0268c90b6bd32d7feba862f879222f06f392e70e008a2f8137",
   "requirements.txt": "f948410896ce1d7fd57b36d2a2aec787e8a4558ddf5fdf42c0f0b61d6e12ba46",
@@ -560,9 +560,9 @@
   "zasady/montaz.md": "781df2b3c622bb53dc688612dbe8d2d96cb6f1924d4487456a9e4959c0694fd0"
  },
  "zmiany": [
-  "Studio, przycisk „🎬 Premiere” przy zadaniu: gdy rolka powstała bez eksportu do Premiere (brak pliku XML w folderze Premiere), Studio robi oś Premiere teraz, z zapisanej osi montażu tej rolki (najnowszej), i dopiero wtedy prosi panel w Premiere o zbudowanie projektu. Wcześniej przycisk nic nie dawał, a panel nie pokazywał prośby „Zbudować teraz?”",
-  "Panel DaVinci, rolka: napisy jako zwykłe napisy DaVinci (ścieżka napisów, edytowalne w DaVinci), podzielone jak we wzorze WSB: krótkie frazy, najwyżej 2 linie, nowy napis po kropce, pytajniku albo pauzie, pojedyncze słowo nigdy nie wisi samo; każdy napis ustawiony co do klatki. Wygląd z presetu napisów DaVinci przez oś-szablon (_system/davinci/szablony_osi/rolka.drt), gdy jest. Gdy DaVinci napisów nie przyjmie, zostają napisy MOV jak dotąd",
-  "Belki WSB v16: tytuł naukowy („dr”, „prof. dr hab.”) trafia do pola „Tytuł przed nazwiskiem”, a granatowa belka sama poszerza się w lewo",
-  "Głos pod YouTube: kopia rozmowy z sumy mikrofonów (stereo, -14 LUFS, szczyty ok. -1,5 dB). Mikrofon z brumem dostaje łagodną bramkę, która ścisza brum w przerwach, a głosu nie zmienia (wąskie wycięcia częstotliwości brumu dawały pogłos, więc ich nie ma)"
+  "Panel Premiere, budowa projektu: nowszy Premiere po utworzeniu nowego projektu zostawiał aktywny poprzedni projekt, więc oś trafiała do niego, a nowy plik .prproj zostawał pusty. Panel bierze teraz nowy projekt z listy otwartych po ścieżce, robi go aktywnym i na nim importuje, układa i zapisuje; po zapisie sprawdza, czy plik nie jest pusty",
+  "Pusty projekt (zbudowany, ale zamknięty bez zapisu) nie blokuje już przycisku „🎬 Premiere”: Studio go pomija, a panel odkłada go do „Poprzednie wersje” i buduje projekt od nowa",
+  "Nagrania z obrotem zapisanym w pliku (np. Sony nagrany w pionie): Premiere po imporcie osi kładł je w poziomie. Panel ustawia teraz sam Rotation w Motion (np. -90), z kontrolą odczytem",
+  "Oś Premiere zrobiona przyciskiem z osi montażu robi się przy każdym kolejnym kliknięciu od nowa, więc poprawki eksportu wchodzą od razu"
  ]
 }
