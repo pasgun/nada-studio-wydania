@@ -1,9 +1,9 @@
 {
- "wersja": "19.85",
- "data": "2026-12-09 10:55",
- "plik": "silnik-19.85.zip",
- "sha256": "12871c780d8da6b138d1dde66d80202e9a087b44da09ca9c12450215503aa74c",
- "rozmiar": 4158275,
+ "wersja": "19.86",
+ "data": "2026-12-09 12:04",
+ "plik": "silnik-19.86.zip",
+ "sha256": "127c971245d5b80c16413fb1bcb9de313a3ccbeb376109562c6d4cabddd42d52",
+ "rozmiar": 4158538,
  "apka_min": "1.0.0",
  "odciski": {
   "pip": "a0220103bb5453778c5c172beb5a6bea861242aba109e67ca718d191bab2a88d",
@@ -174,7 +174,7 @@
   "AGENTS.md": "5fafbafbbc9977be729e2865cdf9ec8476183650a4aa3db485f10682a849fcb6",
   "CLAUDE.md": "a4ffda3c20c32cd3967309f23760e270fa7f2845486c7e59d794095a4698c5ad",
   "GEMINI.md": "ad3a06bfcff6e190b9afc7f1987b01eecad798b8584aa090b72994432433c95f",
-  "WERSJA.txt": "9f34225f85dbb4f809dc7072bf6b923a3afc2725ef4cbf2ae01777fe7205a40a",
+  "WERSJA.txt": "0a63372865438bc4878f44a381ae94caeff976bcfb31dcd379ef41bbd6ad9b70",
   "davinci/CZYTAJ.txt": "c0992456f22d80b25ce2810bf4df4c60442c61a4bd76c34a6dd6f966f76e6ce1",
   "davinci/fusion/dzwiek_na_miejscu.py": "950170a0ad958426fd48b1789d6dc292850bce2ae8b7896c88be1389bd49b182",
   "davinci/fusion/efekty/Nada Ruch klipu.setting": "478f88c6981a9a4bacb131f670426d430818a48ef62860b6aaca7fb7dbc769a7",
@@ -269,7 +269,7 @@
   "narzedzia/lektor.py": "3d7b427b96f9f9c18d550ccaca7c76eedcf19365bdd150d180e16ba013d4acfb",
   "narzedzia/limity.py": "67c4ac74305304d92448c1378c2db0038c90bbd462dcd33adbf8acb34bf527cc",
   "narzedzia/marka.py": "1e4b7464e600d7b3788841de1eda1ae03fa13987a749be4f91b87da4c0025f09",
-  "narzedzia/mcp_studio.py": "5e2fff916dff8d9fd231c335a1dc69c9e3355da4099b424749bd7c5dedfecbc9",
+  "narzedzia/mcp_studio.py": "ad770cb8193e6cf8d8caa826aed177d1ecebdc496176d6c425835e20fcbd601a",
   "narzedzia/miniatury.py": "26b6100af387d94028d20d3cff58c206f91e90fca6f4c13f16ec9fed8b51cd5e",
   "narzedzia/modele/CZYTAJ.txt": "8bcd118956e7bbd399585860c5bcf2fc59e34b8a5e3f2b93da534027ec7190e7",
   "narzedzia/modele/twarze_yunet.onnx": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
@@ -564,11 +564,7 @@
   "zasady/montaz.md": "05f75c69f5ebabad7f0e1a3406fd9e07ed0d460ffe966a593e01b1b052c16224"
  },
  "zmiany": [
-  "Przycisk „🎬 Premiere” w Studio: Premiere uruchamia się sam (gdy był zamknięty), a panel Nada Studio sam otwiera się i buduje projekt z osią, bez klikania „Zbuduj teraz” (nowy niewidoczny pomocnik panelu startuje z Premiere). Starsza prośba (ponad 20 minut) dalej pyta paskiem",
-  "Rolki ładniejsze, zasady dla wszystkich klientów: ujęcia z mówiącym 4–8 s zamiast cięcia co 2 s, przybliżenie tylko na mocnym słowie (najwyżej 1 na 10 s, bez lekkich zoomów), bez tanich przejść (whip, zoom, flash itp. tylko na wyraźną prośbę), nic graficznego przy głowie mówiącego (zapas 48 px), nowe zasady jakości ruchu w animacjach (krzywe, wejścia maską, bez ozdobników) i skille projektowe użytkownika (emil-design-eng, no-ai-design-slop), gdy są dostępne",
-  "Nowe narzędzie kontrola_rolki.py: po montażu samo sprawdza rytm cięć, zoomy, przejścia, efekty dźwiękowe i to, czy grafiki nie zasłaniają głowy (wykrywanie twarzy co 0,25 s); agent kontrola musi poprawić każdy wykryty błąd",
-  "Efekty dźwiękowe: montaż nie używa już wbudowanych, sztucznych efektów; tylko Epidemic Sound (subtelne, 3–6 na rolkę)",
-  "Nowe zadanie (rolka, aftermovie), sekcja Montaż: pole „Ekrany graficzne (białe tła z oknem na film)”: według klienta, bez ekranów, tylko CTA na końcu, 1 w środku + CTA albo kilka + CTA. Bogmat i Stalowy dom mają w notatkach ekran CTA na końcu zawsze",
-  "Console w Studio: pole „Polecenie dla agenta” na dowolne zadania bez osobnego narzędzia (np. zebrać wszystkie rolki klienta w jednym folderze); nowe narzędzie pliki.py (szukanie i kopiowanie, nic nie usuwa)"
+  "Poprawka: „Polecenie dla agenta” w Console nie startowało („Wykonuję tylko polecenia silnika…”), bo silnik nie znał polecenia /polecenie",
+  "Po aktualizacji silnika Studio samo przełącza się na nową wersję połączenia z silnikiem (wcześniej trzeba było zamknąć i otworzyć apkę)"
  ]
 }
