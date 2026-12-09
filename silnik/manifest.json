@@ -1,9 +1,9 @@
 {
- "wersja": "19.87",
- "data": "2026-12-09 14:02",
- "plik": "silnik-19.87.zip",
- "sha256": "cbdcdd6a100ba066c48c5966b7c66403eb74e5b45388f6d5d31e761a6b633e65",
- "rozmiar": 4222788,
+ "wersja": "19.88",
+ "data": "2026-12-09 14:28",
+ "plik": "silnik-19.88.zip",
+ "sha256": "0dd8e48a1dd971cc6c5fd6623c0ea8d613937a49f9f7fdedee0799094b28e3a0",
+ "rozmiar": 4222929,
  "apka_min": "1.0.0",
  "odciski": {
   "pip": "a0220103bb5453778c5c172beb5a6bea861242aba109e67ca718d191bab2a88d",
@@ -174,7 +174,7 @@
   "AGENTS.md": "5fafbafbbc9977be729e2865cdf9ec8476183650a4aa3db485f10682a849fcb6",
   "CLAUDE.md": "a4ffda3c20c32cd3967309f23760e270fa7f2845486c7e59d794095a4698c5ad",
   "GEMINI.md": "ad3a06bfcff6e190b9afc7f1987b01eecad798b8584aa090b72994432433c95f",
-  "WERSJA.txt": "dca804f3d1b6ba9a9f2931d8ed6faa84c65aba3dcee3344ef8a925e3706b681e",
+  "WERSJA.txt": "b72a771b65f221c35dd111233b412f61edfb053e0cd08e00a1c060930e8e8d7c",
   "davinci/CZYTAJ.txt": "c0992456f22d80b25ce2810bf4df4c60442c61a4bd76c34a6dd6f966f76e6ce1",
   "davinci/fusion/dzwiek_na_miejscu.py": "950170a0ad958426fd48b1789d6dc292850bce2ae8b7896c88be1389bd49b182",
   "davinci/fusion/efekty/Nada Ruch klipu.setting": "478f88c6981a9a4bacb131f670426d430818a48ef62860b6aaca7fb7dbc769a7",
@@ -269,7 +269,7 @@
   "narzedzia/lektor.py": "3d7b427b96f9f9c18d550ccaca7c76eedcf19365bdd150d180e16ba013d4acfb",
   "narzedzia/limity.py": "67c4ac74305304d92448c1378c2db0038c90bbd462dcd33adbf8acb34bf527cc",
   "narzedzia/marka.py": "1e4b7464e600d7b3788841de1eda1ae03fa13987a749be4f91b87da4c0025f09",
-  "narzedzia/mcp_studio.py": "61ebcb7fdcac6d22f019061486b117dcdfa1c6c039a56699803e20a304159eef",
+  "narzedzia/mcp_studio.py": "0f3776f48f88eb44298117a93880dad20f76791afb48a573d0df9dc2497d0b19",
   "narzedzia/miniatury.py": "26b6100af387d94028d20d3cff58c206f91e90fca6f4c13f16ec9fed8b51cd5e",
   "narzedzia/modele/CZYTAJ.txt": "8bcd118956e7bbd399585860c5bcf2fc59e34b8a5e3f2b93da534027ec7190e7",
   "narzedzia/modele/twarze_yunet.onnx": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
@@ -567,20 +567,6 @@
   "zasady/montaz.md": "05f75c69f5ebabad7f0e1a3406fd9e07ed0d460ffe966a593e01b1b052c16224"
  },
  "zmiany": [
-  "Nowy wygląd Studio według KV Nada Media: mięta i zieleń, font Outfit (w pakiecie, działa bez internetu), znak połówek w logo, przyciski-pigułki, jasny i ciemny motyw; mniejsze teksty i odstępy, żeby mniej przewijać. Panel w Premiere też w kolorach KV",
-  "Zadania: węższe, zwarte kafelki (Edytuj i Usuń jako małe ikony w rogu kafelka, po najechaniu), nowa kolumna „Poczekalnia” między „Wykonane” i „Zamknięte”: nic tam nie trafia samo, przeciągasz ręcznie",
-  "Klienci: małe karty (logo, nazwa, strona, przyciski) i nowy przycisk „Podgląd”: skrótowy brandbook z kolorami do skopiowania (kliknięcie kopiuje hex), opisami kolorów, próbkami fontów, tonem, CTA i zakazami oraz przyciskiem „Brandbook PDF”",
-  "Console: na liście 5 ostatnich skończonych (reszta pod „Pokaż wszystkie”), wybór mózgu zwinięty w jedną linię, całość mieści się w oknie: przewija się tylko lista i rozmowa, strona nie, więc nie trzeba wyjeżdżać kursorem poza okno rozmowy",
-  "Nowe zadanie: na wierzchu tylko to, co ważne (rodzaj, klient, termin, tytuł, brief z podpowiedzią, Kierunek designu, ustawienia rolki lub grafik, Montaż), reszta w jednym „Więcej ustawień”. Nowy „Kierunek designu”: Referencje (jedna najlepsza albo kilka naraz), Gdy jest kilka grafik lub rolek (każda inna albo spójna seria), Świeżość (świeżo, bezpiecznie, odważnie)",
-  "Silnik: zasady kierunku designu (zadanie.kierunek): jedna grafika = jeden styl z jednego najlepiej pasującego wzoru, różne układy w zadaniu, bez przenoszenia motywów między klientami, skille projektowe obowiązkowe; agent kontroli to sprawdza",
-  "Karta klienta: krótka instrukcja na górze (Wczytaj ze strony → Stwórz brandbook → albo Wczytaj z brandbooka), kolory, fonty, logo i PDF na wierzchu, rzadziej używane części zwinięte",
-  "Wygląd „Las i mięta”: całe menu po lewej ciemnozielone, kolumny tablicy jako jasnozielone pola, nowe przyciski (ciemnozielony = główna rzecz, miętowy = uruchom agenta) i ikony folderu i Premiere",
-  "Kafelek zadania bez materiałów i podglądu wyniku (zostaje przycisk folderu); klienta poznasz po logo albo inicjałach na jego kolorze i nazwie nad tytułem; kilka poprawek zwinięte w „Poprawki (n)”; zadanie czekające na Ciebie ma żółtą ramkę",
-  "Nad tablicą pasek klientów z logo i liczbą otwartych zadań: kliknięcie pokazuje tylko zadania tego klienta",
-  "Przycisk folderu otwiera okno Eksploratora od razu na wierzchu (otwiera je apka, nie silnik w tle)",
-  "Folder klienta zakłada się sam po zapisaniu karty (i dla obecnych klientów); bez przycisku „Utwórz folder”",
-  "Console: do polecenia i odpowiedzi możesz przeciągnąć zdjęcia, PDF-y, filmy albo kliknąć „Dołącz”; agent dostaje kopie w folderze zlecenia (oryginały zostają)",
-  "Console: przyciski folderów i plików z wiadomości agenta są zawsze na końcu wiadomości (z nazwą folderu), a nie w środku tekstu",
-  "Nowe ustawienia domyślne: napisy w rolce wyłączone, timeline do Premiere włączony, „Najpierw pokaż plan i koszt” wyłączone (także w narzędziach)"
+  "Poprawka: „Polecenie dla agenta” z Console widzi teraz połączenia z Higgsfield, Magnific, Epidemic Sound i Artlist (wcześniej silnik wyłączał je, bo polecenie nie ma listy serwisów); przed wydaniem kredytów agent dalej pyta"
  ]
 }
