@@ -1,9 +1,9 @@
 {
- "wersja": "19.89",
- "data": "2026-12-10 07:40",
- "plik": "silnik-19.89.zip",
- "sha256": "ee198b704da0677cbb8208a74b3cfa91a3afff9be8156f4de5fbcec1743f97bc",
- "rozmiar": 4228852,
+ "wersja": "19.90",
+ "data": "2026-12-10 09:22",
+ "plik": "silnik-19.90.zip",
+ "sha256": "03ff332a13fdd873e44abd5ac8e267f7eef5ab8a024f397427161aef3d3f7507",
+ "rozmiar": 4228939,
  "apka_min": "1.0.0",
  "odciski": {
   "pip": "a0220103bb5453778c5c172beb5a6bea861242aba109e67ca718d191bab2a88d",
@@ -174,7 +174,7 @@
   "AGENTS.md": "5fafbafbbc9977be729e2865cdf9ec8476183650a4aa3db485f10682a849fcb6",
   "CLAUDE.md": "b705957af43ba641c7e4be2b32a3cb3b6b29d0172e3e25a041cd515bd45f86ff",
   "GEMINI.md": "ad3a06bfcff6e190b9afc7f1987b01eecad798b8584aa090b72994432433c95f",
-  "WERSJA.txt": "b33b9e423dcb487b5e96abc05fc70951abad98058b6f1e56bddba976ca4e91ff",
+  "WERSJA.txt": "262790bf8b2787ddeef3f154d9c865ea0626645a0d050ea2165111eaa96ef9c1",
   "davinci/CZYTAJ.txt": "c0992456f22d80b25ce2810bf4df4c60442c61a4bd76c34a6dd6f966f76e6ce1",
   "davinci/fusion/dzwiek_na_miejscu.py": "950170a0ad958426fd48b1789d6dc292850bce2ae8b7896c88be1389bd49b182",
   "davinci/fusion/efekty/Nada Ruch klipu.setting": "478f88c6981a9a4bacb131f670426d430818a48ef62860b6aaca7fb7dbc769a7",
@@ -559,7 +559,7 @@
   "studio/fonty/outfit-latin-ext-wght-normal.woff2": "46ef61bf3ff76e84672e5f611d6fb5ba3f56d09e1f6f0c35e29d8533fd844009",
   "studio/fonty/outfit-latin-wght-normal.woff2": "45447a2b45991ea4e67ff0866444ca07fcf62c28dbfd5fa072ab76d3d0c46390",
   "studio/i18n/en.json": "045c93fe57565ef2bb9457b14b221c2fdf455617a09adef27a15afc92dd82fac",
-  "studio/studio.html": "6ea3a7c01e5fb03b345c080a60377584273b8a57ae3ba2a12c0be9da965849b6",
+  "studio/studio.html": "d484dc5d96b333994d7883bd247453b7978438042b5c3e3d6a2e88d9bc5abbb7",
   "zasady/animacje.md": "227ac63975eafa4e9e655ae7f17fbbff24bd4df94ab27f00ac35e74e750bc032",
   "zasady/dzwiek.md": "d7b7c3c2a666d517444740e991b5a294e7c6f6fd37abedf7a73626b9e29271b3",
   "zasady/grafiki.md": "080a7804d867aea099e95cfd2bffc8d0f6ea4a9cc17f51a1836924e458b672b7",
@@ -567,11 +567,6 @@
   "zasady/montaz.md": "05f75c69f5ebabad7f0e1a3406fd9e07ed0d460ffe966a593e01b1b052c16224"
  },
  "zmiany": [
-  "Multicam (panel Premiere i DaVinci, także odcinek podcastu z 3 kamer): dużo mniej planu ogólnego. Plan ogólny najwyżej raz na 30 s i na ok. 12% nagrania; przy mówieniu naraz dopiero, gdy trwa ponad 2 s (krótkie wtrącenia i śmiech zostają na osobie); przebitka w długim monologu domyślnie to reakcja słuchacza, a nie plan ogólny, i dopiero po 20 s",
-  "Multicam zachowuje całe nagranie: nieużyte ujęcia kamer zostają na osi, tylko wyłączone (Shift+E w Premiere, D w DaVinci); bez opcji „Usuń”. W DaVinci panel sam wyłącza te klipy po wczytaniu osi, a odcinek podcastu kładzie je wyłączone pod używanymi ujęciami",
-  "Fonty bez duplikatów: przed instalacją każdy plik jest porównany po nazwie PostScript ze wszystkimi fontami w Windows (rejestr HKLM i HKCU, C:\\Windows\\Fonts i folder fontów użytkownika); taki, który już jest, zostaje pominięty (duplikaty mocno spowalniają Photoshopa). Font zmienny nie wchodzi obok plików statycznych tej samej rodziny i odwrotnie. „Klienci” sprawdza fonty w obu częściach rejestru, po nazwie rodziny z pliku, i instaluje najwyżej 3 rodziny naraz",
-  "Nowe polecenie fonty.py duplikaty: lista zdublowanych fontów w Windows (który plik zostaje, który jest nadmiarowy), bez usuwania",
-  "Panel Premiere (szablony MG): wybór fontu, którego nie ma w Windows, nie instaluje go sam, tylko pokazuje przycisk „Zainstaluj”",
-  "Silnik: uwagi do narzędzi i paneli (multicam, podcast w DaVinci, cięcie ciszy itd.) nie przechodzą na zadania Studio (rolki, grafiki, aftermovie, polecenia) i odwrotnie, chyba że wprost napiszesz, że mają obowiązywać wszędzie"
+  "Poprawka: ikonki folderu i Premiere na kafelku zadania (i inne przyciski z ikonką) znikały po kliknięciu; teraz w trakcie pokazują „…”, a potem wraca ikonka"
  ]
 }
