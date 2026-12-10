@@ -1,9 +1,9 @@
 {
- "wersja": "19.91",
- "data": "2026-12-10 10:26",
- "plik": "silnik-19.91.zip",
- "sha256": "635568b1c41c10d8ca465bc3f56cb823ca286e509242cf0b2c76236414473ccd",
- "rozmiar": 4231946,
+ "wersja": "19.92",
+ "data": "2026-12-10 12:28",
+ "plik": "silnik-19.92.zip",
+ "sha256": "26d09bbb9f5eeea3e900ec3f16fb9853c0e457b9f34ffafc0e62a8c2d68dcafd",
+ "rozmiar": 4237256,
  "apka_min": "1.0.0",
  "odciski": {
   "pip": "a0220103bb5453778c5c172beb5a6bea861242aba109e67ca718d191bab2a88d",
@@ -14,8 +14,8 @@
   "davinci": "215e69d4bff0e36ad15a475909a4a69adbbf1c1988bfe411f10489a8d5b670bd"
  },
  "pliki": {
-  ".claude/agents/animator.md": "a0342c4221ffa6afa59ed9bb598d4e2addc5029ee87225601ce4460459a19038",
-  ".claude/agents/kontrola.md": "4b6b2257c9e0d9d2565797301742cd2ac0ee579c1164a3d8d7e12be20758858f",
+  ".claude/agents/animator.md": "ac43d65b7a70dcf51cdefc2e661b9c34d08d80ffc0806189c946d905c87251f8",
+  ".claude/agents/kontrola.md": "611527086eb009b41f197f998704759331c1c4188468b376ded5309f637c6711",
   ".claude/agents/muzyka.md": "829ad4402f3ac47f9a10ac006058294aa1997582179e848892b609ddbfd76cb1",
   ".claude/settings.json": "5a45572c4fa1cda3c4908879a78d49cb2f1f5246c935ee8280b51cd1f1120153",
   ".claude/skills/ZEWNETRZNE.md": "4a90a4b304efdabdce39238d75be914571e34f43b1982903533fcc106d8c01d1",
@@ -49,7 +49,7 @@
   ".claude/skills/elevenlabs-sfx/LICENSE": "4ab5e9af2296f748eefa6c0696667f83aa9c0edda7b6972785966b60644b3da6",
   ".claude/skills/elevenlabs-sfx/SKILL.md": "324c885f7eebdfcf7cd05a04478b9f747d57d663e779d9b5d072679d9a79235d",
   ".claude/skills/formaty/SKILL.md": "4625ef82eb420dc6e78b133686bbd380dbf48ed021375735ac6480388295e3ec",
-  ".claude/skills/grafika/SKILL.md": "c097cfe1e90374969c476a56742678e3640a86918f5b3ce948308cff6ff05db2",
+  ".claude/skills/grafika/SKILL.md": "d41975646b4f942c15f1e42b23104a2c7369cd34ff9d95bbe0fb9cd3de0bd9a0",
   ".claude/skills/hyperframes/LICENSE": "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8",
   ".claude/skills/hyperframes/SKILL.md": "3cfb8440d8cd3fdd54e8bfd66c74fea68955c9828891748967f744b1994656f4",
   ".claude/skills/hyperframes/assets/frame-presets/biennale-yellow/FRAME.md": "76d22cced9c152b0edb520543cf34c4ce772a312caa7211c40d4315b53c053cf",
@@ -158,7 +158,7 @@
   ".claude/skills/polecenie/SKILL.md": "a7ff9653ee7752b72be5809527ed47ccda08e492ad67ba5bd427722c12919628",
   ".claude/skills/reel-export/LICENSE": "ed17713237d18555a34c208bf0cb1ce347faa937731d509e265ce91be660e218",
   ".claude/skills/reel-export/SKILL.md": "82094b671e279a076e3799eae92b0ffa8d788680b074f25f6ea50874804fc368",
-  ".claude/skills/rolka/SKILL.md": "c0cbee4da096fc544f2ec5d5a97ef657da378118144aa556e957ca78ecc1d16a",
+  ".claude/skills/rolka/SKILL.md": "539015099eb9a18f3517ad6157cbe4ad0b42cd8676677f1a1b22151fd79b4984",
   ".claude/skills/social/LICENSE": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
   ".claude/skills/social/SKILL.md": "1b2f92950fbb0ab47a117008bfbb4030eff13f6e7fc2e9e353e3f1142d5e14fc",
   ".claude/skills/social/references/carousel-frameworks.md": "e703aa530ec9f68cdf5b58e8e0d4d1a5cc3f22b9e2d3e3222f16a9763d423247",
@@ -172,9 +172,9 @@
   ".claude/skills/transkrypcja/SKILL.md": "688f42a2f66df0a636d2bf78bfb549ce7322b1b114b361443f57aa5e91353c42",
   ".env.przyklad": "6f37395330beb28969e1f49d72dba5579bb8e5990442681e4ef8fe0e1a7a98ca",
   "AGENTS.md": "5fafbafbbc9977be729e2865cdf9ec8476183650a4aa3db485f10682a849fcb6",
-  "CLAUDE.md": "b705957af43ba641c7e4be2b32a3cb3b6b29d0172e3e25a041cd515bd45f86ff",
+  "CLAUDE.md": "30dfd6eeeb1ca5faa250f0e3bb0174c71b0cec7a18f6b1d70bf897be2fec5f5c",
   "GEMINI.md": "ad3a06bfcff6e190b9afc7f1987b01eecad798b8584aa090b72994432433c95f",
-  "WERSJA.txt": "24ce285a0c07acab45e4582d4bf3a36f0fac7b1e3fa7805362fdcfe41070e959",
+  "WERSJA.txt": "6c7efc7c6105d096c44798b8dfc7561db4f5f7e75122a9b33b488092221f0aed",
   "davinci/CZYTAJ.txt": "c0992456f22d80b25ce2810bf4df4c60442c61a4bd76c34a6dd6f966f76e6ce1",
   "davinci/fusion/dzwiek_na_miejscu.py": "950170a0ad958426fd48b1789d6dc292850bce2ae8b7896c88be1389bd49b182",
   "davinci/fusion/efekty/Nada Ruch klipu.setting": "478f88c6981a9a4bacb131f670426d430818a48ef62860b6aaca7fb7dbc769a7",
@@ -559,16 +559,17 @@
   "studio/fonty/outfit-latin-ext-wght-normal.woff2": "46ef61bf3ff76e84672e5f611d6fb5ba3f56d09e1f6f0c35e29d8533fd844009",
   "studio/fonty/outfit-latin-wght-normal.woff2": "45447a2b45991ea4e67ff0866444ca07fcf62c28dbfd5fa072ab76d3d0c46390",
   "studio/i18n/en.json": "045c93fe57565ef2bb9457b14b221c2fdf455617a09adef27a15afc92dd82fac",
-  "studio/studio.html": "d484dc5d96b333994d7883bd247453b7978438042b5c3e3d6a2e88d9bc5abbb7",
-  "zasady/animacje.md": "227ac63975eafa4e9e655ae7f17fbbff24bd4df94ab27f00ac35e74e750bc032",
+  "studio/studio.html": "29b09bfbeef6ff7f22ef2b11f28bc288d29afde129949aa784b226bafc1be060",
+  "zasady/animacje.md": "10c9f8134d60ab0f7d2f1b15e4a7008809d58642d55cfeda0009b695cce26d63",
   "zasady/dzwiek.md": "0c3ca06bbbf09b311c3c6331739c0b8c89edb7885c1ad4a02b2199c764a3bd10",
   "zasady/grafiki.md": "080a7804d867aea099e95cfd2bffc8d0f6ea4a9cc17f51a1836924e458b672b7",
   "zasady/marka.md": "7dc2c7d55c0bd0aaff9478fa338c4b19dc41b1630363be74ac860576296bd341",
   "zasady/montaz.md": "05f75c69f5ebabad7f0e1a3406fd9e07ed0d460ffe966a593e01b1b052c16224"
  },
  "zmiany": [
-  "Projekt Premiere: naprawione brakujące albo puste klipy i przejścia bez końcówek. Przyczyna: przy nagraniach z inną liczbą klatek niż oś (np. telefon/DJI 59,94 kl./s, Sony 50 kl./s na osi 30 kl./s) oś Premiere podawała punkt wejścia w klatkach pliku, a Premiere czyta go w klatkach osi. Klip pokazywał wtedy fragment dwa razy dalej, wypadał poza koniec nagrania (pusty, kreskowany klip) albo przejście nie miało zapasu klatek. Teraz wszystko jest liczone w klatkach osi",
-  "Przycisk „Premiere” przy starszych zadaniach sam to wykrywa: robi nową, poprawioną oś z montażu („… (poprawiona)”) i buduje nowy projekt; stare projekty zostają nietknięte",
-  "Muzyka: agent muzyki (teraz na mocniejszym modelu) najpierw ustala klimat rolki z jej treści, wzorów klienta (tempo i charakter muzyki we wzorach) i historii ocen; lista zakazanych tandetnych podkładów („corporate”, „uplifting”, „happy”, ukulele, klaskanie, „epic trailer” i podobne) i sprawdzenie każdego kandydata pytaniem „czy mógłby lecieć w reklamie dobrej marki z tej branży?”. Agent kontroli sprawdza też dobór muzyki"
+  "„Szablony reels” (białe ekrany z oknem na film i ekran CTA): nowa nazwa w zadaniu i przełącznik „Szablony reels w rolkach” w karcie klienta. Odznaczony = rolki tego klienta bez nich (chyba że w zadaniu wybierzesz inaczej); zaznaczony bez notatek = 1 ekran w środku + CTA",
+  "Szablony reels za każdym razem inaczej: dziennik ekranów klienta, ten sam układ najwyżej co trzecią rolkę, w każdej rolce co najmniej jeden nowy wariant na bazie referencji klienta (np. okno w 3 pasach jak w Bogmat 41, okno u góry z listą jak w Stalowy dom 13); kontrola sprawdza, czy nie ma powtórki 1:1",
+  "Okno nowego zadania: przyciski „Filmy” / „Grafiki” nad „Kierunkiem designu”, a pod nim zwijane „Wytyczne” (wszystkie opcjonalne): cel, gdzie pójdzie, ton, a dla filmów tempo, hak, muzyka, logo; dla grafik ilość tekstu, tło, ludzie; plus krótkie „Czego unikać”",
+  "Karta klienta: przyciski „Filmy” / „Grafiki” pokazują tylko ustawienia danego rodzaju (rolki: szablony reels, wytyczne, animacje, lektor; grafiki: wytyczne); „Czego zawsze unikać”. Wytyczne z karty klienta są domyślne dla jego zadań, zadanie może je zmienić"
  ]
 }
