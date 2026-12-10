@@ -1,9 +1,9 @@
 {
- "wersja": "19.90",
- "data": "2026-12-10 09:22",
- "plik": "silnik-19.90.zip",
- "sha256": "03ff332a13fdd873e44abd5ac8e267f7eef5ab8a024f397427161aef3d3f7507",
- "rozmiar": 4228939,
+ "wersja": "19.91",
+ "data": "2026-12-10 10:26",
+ "plik": "silnik-19.91.zip",
+ "sha256": "635568b1c41c10d8ca465bc3f56cb823ca286e509242cf0b2c76236414473ccd",
+ "rozmiar": 4231946,
  "apka_min": "1.0.0",
  "odciski": {
   "pip": "a0220103bb5453778c5c172beb5a6bea861242aba109e67ca718d191bab2a88d",
@@ -15,8 +15,8 @@
  },
  "pliki": {
   ".claude/agents/animator.md": "a0342c4221ffa6afa59ed9bb598d4e2addc5029ee87225601ce4460459a19038",
-  ".claude/agents/kontrola.md": "5f07888e3eccc9b96ce5cb333006e8c5c6b3fa1b99d598ccf59dcc217599cc6a",
-  ".claude/agents/muzyka.md": "2c1df349005ebf22e1fbc0bc62e469435a8e295fe2ba4030a80a97c3e3f69ac3",
+  ".claude/agents/kontrola.md": "4b6b2257c9e0d9d2565797301742cd2ac0ee579c1164a3d8d7e12be20758858f",
+  ".claude/agents/muzyka.md": "829ad4402f3ac47f9a10ac006058294aa1997582179e848892b609ddbfd76cb1",
   ".claude/settings.json": "5a45572c4fa1cda3c4908879a78d49cb2f1f5246c935ee8280b51cd1f1120153",
   ".claude/skills/ZEWNETRZNE.md": "4a90a4b304efdabdce39238d75be914571e34f43b1982903533fcc106d8c01d1",
   ".claude/skills/ad-creative/LICENSE": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
@@ -174,7 +174,7 @@
   "AGENTS.md": "5fafbafbbc9977be729e2865cdf9ec8476183650a4aa3db485f10682a849fcb6",
   "CLAUDE.md": "b705957af43ba641c7e4be2b32a3cb3b6b29d0172e3e25a041cd515bd45f86ff",
   "GEMINI.md": "ad3a06bfcff6e190b9afc7f1987b01eecad798b8584aa090b72994432433c95f",
-  "WERSJA.txt": "262790bf8b2787ddeef3f154d9c865ea0626645a0d050ea2165111eaa96ef9c1",
+  "WERSJA.txt": "24ce285a0c07acab45e4582d4bf3a36f0fac7b1e3fa7805362fdcfe41070e959",
   "davinci/CZYTAJ.txt": "c0992456f22d80b25ce2810bf4df4c60442c61a4bd76c34a6dd6f966f76e6ce1",
   "davinci/fusion/dzwiek_na_miejscu.py": "950170a0ad958426fd48b1789d6dc292850bce2ae8b7896c88be1389bd49b182",
   "davinci/fusion/efekty/Nada Ruch klipu.setting": "478f88c6981a9a4bacb131f670426d430818a48ef62860b6aaca7fb7dbc769a7",
@@ -269,7 +269,7 @@
   "narzedzia/lektor.py": "3d7b427b96f9f9c18d550ccaca7c76eedcf19365bdd150d180e16ba013d4acfb",
   "narzedzia/limity.py": "67c4ac74305304d92448c1378c2db0038c90bbd462dcd33adbf8acb34bf527cc",
   "narzedzia/marka.py": "1e4b7464e600d7b3788841de1eda1ae03fa13987a749be4f91b87da4c0025f09",
-  "narzedzia/mcp_studio.py": "0f3776f48f88eb44298117a93880dad20f76791afb48a573d0df9dc2497d0b19",
+  "narzedzia/mcp_studio.py": "d0de38f82a3a4299fa29c624f9da2e11420c1fdf91b110767afedf494204320e",
   "narzedzia/miniatury.py": "26b6100af387d94028d20d3cff58c206f91e90fca6f4c13f16ec9fed8b51cd5e",
   "narzedzia/modele/CZYTAJ.txt": "8bcd118956e7bbd399585860c5bcf2fc59e34b8a5e3f2b93da534027ec7190e7",
   "narzedzia/modele/twarze_yunet.onnx": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
@@ -297,7 +297,7 @@
   "narzedzia/podcast_odcinek.py": "f5d685d17ea4832c350e808cf6e924dd75ced748925153e129b73d27578f4fe7",
   "narzedzia/porzadek.py": "f7cb3eb2551efa93300785d77c5b60c4c0099d60d72d4bbb8d2d3c8290e10583",
   "narzedzia/postep.py": "24b4781e6a1c867ab8b21f36264ff56a21cf04107a4ac5ea45793650c9dc0850",
-  "narzedzia/premiere.py": "5afc643d3d9e6abd96fa7d25568efd4c4e58d1e54364e4cad53e13767d303d80",
+  "narzedzia/premiere.py": "f2dca88a2588a201dd68ad86f729eb8073845f75026b8bc02c147e33e1d99fe6",
   "narzedzia/prompty/wpadki.md": "25b75898afd8daa65fafab79f83c53dbe674bcc391693513dff9ade1049aa0b7",
   "narzedzia/psd/package-lock.json": "172b0e64399b63221569d4434965a5246370ba3d291d07092039ac77100f894f",
   "narzedzia/psd/package.json": "2c3877a446d7bec3eea810838e7985c2505d4fd1e089096c71777153602ed489",
@@ -561,12 +561,14 @@
   "studio/i18n/en.json": "045c93fe57565ef2bb9457b14b221c2fdf455617a09adef27a15afc92dd82fac",
   "studio/studio.html": "d484dc5d96b333994d7883bd247453b7978438042b5c3e3d6a2e88d9bc5abbb7",
   "zasady/animacje.md": "227ac63975eafa4e9e655ae7f17fbbff24bd4df94ab27f00ac35e74e750bc032",
-  "zasady/dzwiek.md": "d7b7c3c2a666d517444740e991b5a294e7c6f6fd37abedf7a73626b9e29271b3",
+  "zasady/dzwiek.md": "0c3ca06bbbf09b311c3c6331739c0b8c89edb7885c1ad4a02b2199c764a3bd10",
   "zasady/grafiki.md": "080a7804d867aea099e95cfd2bffc8d0f6ea4a9cc17f51a1836924e458b672b7",
   "zasady/marka.md": "7dc2c7d55c0bd0aaff9478fa338c4b19dc41b1630363be74ac860576296bd341",
   "zasady/montaz.md": "05f75c69f5ebabad7f0e1a3406fd9e07ed0d460ffe966a593e01b1b052c16224"
  },
  "zmiany": [
-  "Poprawka: ikonki folderu i Premiere na kafelku zadania (i inne przyciski z ikonką) znikały po kliknięciu; teraz w trakcie pokazują „…”, a potem wraca ikonka"
+  "Projekt Premiere: naprawione brakujące albo puste klipy i przejścia bez końcówek. Przyczyna: przy nagraniach z inną liczbą klatek niż oś (np. telefon/DJI 59,94 kl./s, Sony 50 kl./s na osi 30 kl./s) oś Premiere podawała punkt wejścia w klatkach pliku, a Premiere czyta go w klatkach osi. Klip pokazywał wtedy fragment dwa razy dalej, wypadał poza koniec nagrania (pusty, kreskowany klip) albo przejście nie miało zapasu klatek. Teraz wszystko jest liczone w klatkach osi",
+  "Przycisk „Premiere” przy starszych zadaniach sam to wykrywa: robi nową, poprawioną oś z montażu („… (poprawiona)”) i buduje nowy projekt; stare projekty zostają nietknięte",
+  "Muzyka: agent muzyki (teraz na mocniejszym modelu) najpierw ustala klimat rolki z jej treści, wzorów klienta (tempo i charakter muzyki we wzorach) i historii ocen; lista zakazanych tandetnych podkładów („corporate”, „uplifting”, „happy”, ukulele, klaskanie, „epic trailer” i podobne) i sprawdzenie każdego kandydata pytaniem „czy mógłby lecieć w reklamie dobrej marki z tej branży?”. Agent kontroli sprawdza też dobór muzyki"
  ]
 }
