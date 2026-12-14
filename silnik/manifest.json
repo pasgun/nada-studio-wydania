@@ -1,9 +1,9 @@
 {
- "wersja": "19.94",
- "data": "2026-12-14 21:34",
- "plik": "silnik-19.94.zip",
- "sha256": "fc6b5abb4c31e74faa7e7f4d61a46f355266920d84223317deca87b220e05be4",
- "rozmiar": 4248273,
+ "wersja": "19.95",
+ "data": "2026-12-15 00:09",
+ "plik": "silnik-19.95.zip",
+ "sha256": "fd70a3b008d9e9e6c28aecf5f913f963abaaa19c4515ead81cbd80c58209c604",
+ "rozmiar": 4250917,
  "apka_min": "1.0.0",
  "odciski": {
   "pip": "a0220103bb5453778c5c172beb5a6bea861242aba109e67ca718d191bab2a88d",
@@ -15,7 +15,7 @@
  },
  "pliki": {
   ".claude/agents/animator.md": "ac43d65b7a70dcf51cdefc2e661b9c34d08d80ffc0806189c946d905c87251f8",
-  ".claude/agents/kontrola.md": "2e7f6144616a95b3707ec4818aebf87ef201d437e1c960edad8a3fd0702b4905",
+  ".claude/agents/kontrola.md": "39dcd0e94b53d0362a103861002f76a1857af3da9778d7bb7bc4eee9e93d38ed",
   ".claude/agents/muzyka.md": "829ad4402f3ac47f9a10ac006058294aa1997582179e848892b609ddbfd76cb1",
   ".claude/settings.json": "5a45572c4fa1cda3c4908879a78d49cb2f1f5246c935ee8280b51cd1f1120153",
   ".claude/skills/ZEWNETRZNE.md": "4a90a4b304efdabdce39238d75be914571e34f43b1982903533fcc106d8c01d1",
@@ -172,9 +172,9 @@
   ".claude/skills/transkrypcja/SKILL.md": "688f42a2f66df0a636d2bf78bfb549ce7322b1b114b361443f57aa5e91353c42",
   ".env.przyklad": "6f37395330beb28969e1f49d72dba5579bb8e5990442681e4ef8fe0e1a7a98ca",
   "AGENTS.md": "5fafbafbbc9977be729e2865cdf9ec8476183650a4aa3db485f10682a849fcb6",
-  "CLAUDE.md": "30dfd6eeeb1ca5faa250f0e3bb0174c71b0cec7a18f6b1d70bf897be2fec5f5c",
+  "CLAUDE.md": "b5ed9ff0b75a8f0de0ad43b18ebd410c33e11fd7063d590acad3a2f5ef5570e3",
   "GEMINI.md": "ad3a06bfcff6e190b9afc7f1987b01eecad798b8584aa090b72994432433c95f",
-  "WERSJA.txt": "2904e1f97e7f9e4ea88e5e7a08771a2acc1251a502483a79be4b7bb7aa2f2435",
+  "WERSJA.txt": "48ef058b3ee9728ccfa8a468754b09b68b3b4800983de4800ec136152a98b88f",
   "davinci/CZYTAJ.txt": "c0992456f22d80b25ce2810bf4df4c60442c61a4bd76c34a6dd6f966f76e6ce1",
   "davinci/fusion/dzwiek_na_miejscu.py": "950170a0ad958426fd48b1789d6dc292850bce2ae8b7896c88be1389bd49b182",
   "davinci/fusion/efekty/Nada Ruch klipu.setting": "478f88c6981a9a4bacb131f670426d430818a48ef62860b6aaca7fb7dbc769a7",
@@ -265,7 +265,7 @@
   "narzedzia/kolor/luty/CZYTAJ.txt": "805b7f150beffd9308f36592cf213b1ac9493243e8c4b59e6e12664deef14208",
   "narzedzia/kolor.py": "7980bcb54dabb699ab896764e4a3f801e4bd94cfe33ad43838fa9c6d1da73756",
   "narzedzia/kompozycja.py": "c65538f087c17f34c6adf64492abf648e1765a0ad7fda0b82abe0f226ec46852",
-  "narzedzia/kontrola_rolki.py": "e1d9b890fad40d787e2173b86099f277e1da6d641bfcc31a72c58e7f544b93d2",
+  "narzedzia/kontrola_rolki.py": "7d93be9dc47b97bb51be18f6774aff59fbea9bae637cfcf3a85ac44a4af42976",
   "narzedzia/lektor.py": "3d7b427b96f9f9c18d550ccaca7c76eedcf19365bdd150d180e16ba013d4acfb",
   "narzedzia/limity.py": "67c4ac74305304d92448c1378c2db0038c90bbd462dcd33adbf8acb34bf527cc",
   "narzedzia/marka.py": "1e4b7464e600d7b3788841de1eda1ae03fa13987a749be4f91b87da4c0025f09",
@@ -559,15 +559,18 @@
   "studio/fonty/outfit-latin-ext-wght-normal.woff2": "46ef61bf3ff76e84672e5f611d6fb5ba3f56d09e1f6f0c35e29d8533fd844009",
   "studio/fonty/outfit-latin-wght-normal.woff2": "45447a2b45991ea4e67ff0866444ca07fcf62c28dbfd5fa072ab76d3d0c46390",
   "studio/i18n/en.json": "045c93fe57565ef2bb9457b14b221c2fdf455617a09adef27a15afc92dd82fac",
-  "studio/studio.html": "29b09bfbeef6ff7f22ef2b11f28bc288d29afde129949aa784b226bafc1be060",
-  "zasady/animacje.md": "d32a42a4dfb5489852141c77df4a1b64b9266c1458239cfa3274477391f64a0a",
+  "studio/studio.html": "ddd8cd6bfece6f885342e30cbb798b3cca3bdbd3385448cc193992c83cd5e4ca",
+  "zasady/animacje.md": "7dcf2c2ddcfeaa5ea054f0a01ecc00cdc662dd9357ac85839f767f5b7faec9c9",
   "zasady/dzwiek.md": "0c3ca06bbbf09b311c3c6331739c0b8c89edb7885c1ad4a02b2199c764a3bd10",
   "zasady/grafiki.md": "080a7804d867aea099e95cfd2bffc8d0f6ea4a9cc17f51a1836924e458b672b7",
   "zasady/marka.md": "7dc2c7d55c0bd0aaff9478fa338c4b19dc41b1630363be74ac860576296bd341",
   "zasady/montaz.md": "4ca043f97fe3806c13678dab234295a5416fd5b69fcfaec2ecd8e0e71c2aaf59"
  },
  "zmiany": [
-  "Podcast w DaVinci: gdy wspólny miks z RØDECastera (Live-Mix) ma głośny szum tła albo brum, a osobne mikrofony są czyste, głos pod YouTube powstaje z osobnych mikrofonów (z bramką na mikrofonie z brumem). Wejście HDMI (dźwięk z kamery) nie jest brane za mikrofon",
-  "Głos pod YouTube: gdy w nagraniu (np. Live-Mix z RØDECastera albo osobnym mikrofonie) jest cichy brum sieci, po podgłośnieniu do -14 LUFS robił się słyszalny w przerwach. Teraz silnik sam sprawdza brum w prawdziwych przerwach każdego pliku i łagodna bramka ścisza przerwy (próg tuż nad szumem tła, pod najcichszą mową); samego głosu nie zmienia"
+  "Szablony reels (wszyscy klienci): twardy zakaz małych ramek. Liczy się wysokość okna z nagraniem: co najmniej 720 px (najlepiej 900–1250), szerokość dowolna (nie mniej niż połowa kadru), dwa ekrany w jednej rolce mają różne okna, a kadr od razu stawia głowę wysoko w oknie (z ramionami). Kontrola rolki mierzy to sama i takiej rolki nie wolno oddać",
+  "Szablony reels: białe pole nie stoi puste. Oprócz nagłówka jest podtytuł z tego, o czym prowadzący mówi dokładnie w czasie ekranu (3–9 słów z transkrypcji), a w razie potrzeby logo albo pasek w kolorach marki; najwyżej 4 elementy, w stylu marki. Kontrola mierzy puste pasy tła (najwyżej ok. 20% kadru)",
+  "Nowe zadanie: wybór muzyki (Epidemic Sound, Artlist) znowu działa i jest na wierzchu. Zniknął, bo pole „Muzyka” w Wytycznych miało tę samą nazwę wewnętrzną i przejmowało jego miejsce",
+  "Notatki klienta (marka.md i inne): agenci zmieniają je tylko pojedynczymi wpisami, nigdy nie zapisują całego pliku od nowa, żeby nie kasować uwag dopisanych w międzyczasie",
+  "Tablica zadań: pole poprawki na kafelku już nie mruga. Odświeżanie w tle czeka, aż skończysz pisać, więc kursor nie skacze, a zaznaczony tekst da się od razu usunąć"
  ]
 }
