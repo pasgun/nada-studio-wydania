@@ -1,9 +1,9 @@
 {
- "wersja": "19.93",
- "data": "2026-12-14 12:40",
- "plik": "silnik-19.93.zip",
- "sha256": "72303983d59eb6a03c4686d31bab4130bea0db81eaf0118b4aa0986838e97f7d",
- "rozmiar": 4246924,
+ "wersja": "19.94",
+ "data": "2026-12-14 21:34",
+ "plik": "silnik-19.94.zip",
+ "sha256": "fc6b5abb4c31e74faa7e7f4d61a46f355266920d84223317deca87b220e05be4",
+ "rozmiar": 4248273,
  "apka_min": "1.0.0",
  "odciski": {
   "pip": "a0220103bb5453778c5c172beb5a6bea861242aba109e67ca718d191bab2a88d",
@@ -174,7 +174,7 @@
   "AGENTS.md": "5fafbafbbc9977be729e2865cdf9ec8476183650a4aa3db485f10682a849fcb6",
   "CLAUDE.md": "30dfd6eeeb1ca5faa250f0e3bb0174c71b0cec7a18f6b1d70bf897be2fec5f5c",
   "GEMINI.md": "ad3a06bfcff6e190b9afc7f1987b01eecad798b8584aa090b72994432433c95f",
-  "WERSJA.txt": "54ae4130745863955e3726a54629faf76b0cf68922fa77738b96abfd306ecd36",
+  "WERSJA.txt": "2904e1f97e7f9e4ea88e5e7a08771a2acc1251a502483a79be4b7bb7aa2f2435",
   "davinci/CZYTAJ.txt": "c0992456f22d80b25ce2810bf4df4c60442c61a4bd76c34a6dd6f966f76e6ce1",
   "davinci/fusion/dzwiek_na_miejscu.py": "950170a0ad958426fd48b1789d6dc292850bce2ae8b7896c88be1389bd49b182",
   "davinci/fusion/efekty/Nada Ruch klipu.setting": "478f88c6981a9a4bacb131f670426d430818a48ef62860b6aaca7fb7dbc769a7",
@@ -256,7 +256,7 @@
   "narzedzia/formaty.py": "1607a00e11046697d8b1a18239d9a339b87323e32d87eb8ab2e8eca4f11f1e22",
   "narzedzia/freepik.py": "e4b2b3920f1e9b30268a58c8a29c0da985d7bdeb47e8a66e960a265ea8f27545",
   "narzedzia/gemini.py": "4d9471be5f96f6cf8fb0b14659e222bbdb3a428f8ba100989008142e6bd4bea1",
-  "narzedzia/glos.py": "ab2a184589cf12a27da0f3d83215805356ebce2625b0749e54488c699a90458e",
+  "narzedzia/glos.py": "c92fc05803b60d22b61288140e127146a865eca119e044378017b41b65d3014b",
   "narzedzia/grafika.py": "b080eae9caa48b5d287dd9c9146981b6165a51de4363e48e5f6ff1c471f603ba",
   "narzedzia/granice.py": "92d9774cd36d27e5719e4fbffa113f87736c76706ac3a7addc1d69d913517187",
   "narzedzia/higgsfield.py": "9d4e997214ea2f7c80933c62446d3f91ae1b8cd77368c4efd6a39d904e62addc",
@@ -294,7 +294,7 @@
   "narzedzia/pliki.py": "4c3d0abc1e0b13a9df2468788e543d7a42ff904ab1662c43e0b642ec7ec5244d",
   "narzedzia/pobierz.py": "1e493d30cf0dc47c6009bc2afabaeaa6e48753c13e809404833a2e69e075bbcd",
   "narzedzia/podcast.py": "013bce57eeb7b9c66031146a8cecb2e492f299e56657470a344fb59cebaa73b7",
-  "narzedzia/podcast_odcinek.py": "7151e6f917000191845df73a38ea0f31ace985f8496120bb7eb56b105f544694",
+  "narzedzia/podcast_odcinek.py": "eced23617b4976cba27e398f50dc9144ed6bb47ca5bad381bb06ce799c9b75de",
   "narzedzia/porzadek.py": "f7cb3eb2551efa93300785d77c5b60c4c0099d60d72d4bbb8d2d3c8290e10583",
   "narzedzia/postep.py": "24b4781e6a1c867ab8b21f36264ff56a21cf04107a4ac5ea45793650c9dc0850",
   "narzedzia/premiere.py": "f2dca88a2588a201dd68ad86f729eb8073845f75026b8bc02c147e33e1d99fe6",
@@ -567,16 +567,7 @@
   "zasady/montaz.md": "4ca043f97fe3806c13678dab234295a5416fd5b69fcfaec2ecd8e0e71c2aaf59"
  },
  "zmiany": [
-  "Podcast w DaVinci: wyłączone ścieżki z Twojej osi (np. V2 z kamerą, wyciszona A2 z dźwiękiem z aparatu) zostają w odcinku wyłączone i nie liczą się przy rozpoznawaniu kamer, belek, kadru rolki ani dźwięku. Wcześniej wyłączona V2 wracała włączona na wierzch całego odcinka, a dźwięk z kamery wchodził do głosu pod YouTube",
-  "Głos pod YouTube: dźwięk z kamer (mikrofon w aparacie) nie trafia do sumy, gdy jest plik z rejestratora albo mikrofonów",
-  "Belki: nigdy przed intrem ani we wstępie i nigdy jedna za drugą (taka belka jest pomijana z uwagą). Wcześniej belki potrafiły stanąć trzy pod rząd i uciąć intro do jednej klatki",
-  "Napisy rolki (DaVinci): lądują od początku rolki (wcześniej DaVinci kładł je za końcem rolki); gdy DaVinci położy je w złym miejscu, panel je zdejmuje i mówi, co zrobić",
-  "Muzyka, glitche, intro i outro z szablonu odcinka: gdy dysk zmienił literę (np. G: na E:), panel znajduje plik pod tą samą ścieżką na innym dysku",
-  "Kadr rolki na twarz: panel wybiera osobę, która stale jest w kadrze (grupa twarzy z 20 klatek), a nie największy przypadkowy kształt; wcześniej kadr potrafił uciec w bok",
-  "Szablony reels: kontrola rolki sama znajduje okno z nagraniem, mierzy je i sprawdza, czy głowa stoi w górnej części okna (z widocznymi ramionami), a nie wystaje u dołu. Przy złym kadrze podaje gotowe nowe ustawienie kadru dla ujęcia pod ekranem; ujęcie pod ekranem dostaje własny kadr",
-  "Panele w Premiere i DaVinci w nowych kolorach marki („Las i mięta”, jak apka): ciemnozielone tło, miętowe główne przyciski i wybrane zakładki",
-  "Panel w Premiere: narzędzia na ekranie głównym w grupach (Montaż, Grafika i napisy, Materiały), objaśnienia opcji widoczne pod nimi zamiast w dymkach, jaśniejsze nazwy (np. „AI do zadań” zamiast „Mózg”, „Zamiana mowy na tekst”, „Co zrobić z wpadkami”, „Dokładność AI”, w Animacjach „Galeria / Moje / Ruch klipów / Starsze”)",
-  "Panel w DaVinci: zakładki jako przyciski w dwóch rzędach, „Cięcie” zamiast „Wpadki”, te same jaśniejsze nazwy opcji",
-  "Szablony reels: agent najpierw ogląda zrzuty wzorów klienta (referencje/wideo/ekrany_reels) i animacje w referencjach. Białe tło zostaje, okno z nagraniem duże (np. nagranie u góry od krawędzi do krawędzi, tekst i animacje pod nim na białym). Małe okna z marginesami to błąd."
+  "Podcast w DaVinci: gdy wspólny miks z RØDECastera (Live-Mix) ma głośny szum tła albo brum, a osobne mikrofony są czyste, głos pod YouTube powstaje z osobnych mikrofonów (z bramką na mikrofonie z brumem). Wejście HDMI (dźwięk z kamery) nie jest brane za mikrofon",
+  "Głos pod YouTube: gdy w nagraniu (np. Live-Mix z RØDECastera albo osobnym mikrofonie) jest cichy brum sieci, po podgłośnieniu do -14 LUFS robił się słyszalny w przerwach. Teraz silnik sam sprawdza brum w prawdziwych przerwach każdego pliku i łagodna bramka ścisza przerwy (próg tuż nad szumem tła, pod najcichszą mową); samego głosu nie zmienia"
  ]
 }
