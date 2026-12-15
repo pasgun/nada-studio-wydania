@@ -1,9 +1,9 @@
 {
- "wersja": "19.95",
- "data": "2026-12-15 00:09",
- "plik": "silnik-19.95.zip",
- "sha256": "fd70a3b008d9e9e6c28aecf5f913f963abaaa19c4515ead81cbd80c58209c604",
- "rozmiar": 4250917,
+ "wersja": "19.96",
+ "data": "2026-12-15 11:06",
+ "plik": "silnik-19.96.zip",
+ "sha256": "6acb667f9b3ad7bc5109cb2ea7e7873a4762544a9b1106c912335c99484317b3",
+ "rozmiar": 4252527,
  "apka_min": "1.0.0",
  "odciski": {
   "pip": "a0220103bb5453778c5c172beb5a6bea861242aba109e67ca718d191bab2a88d",
@@ -158,7 +158,7 @@
   ".claude/skills/polecenie/SKILL.md": "a7ff9653ee7752b72be5809527ed47ccda08e492ad67ba5bd427722c12919628",
   ".claude/skills/reel-export/LICENSE": "ed17713237d18555a34c208bf0cb1ce347faa937731d509e265ce91be660e218",
   ".claude/skills/reel-export/SKILL.md": "82094b671e279a076e3799eae92b0ffa8d788680b074f25f6ea50874804fc368",
-  ".claude/skills/rolka/SKILL.md": "5a02eafbed9dd085ee223e92bbbe376477a7fafacc823ca230ff1dc5b1472a92",
+  ".claude/skills/rolka/SKILL.md": "ca52d8ad7a0f337272eb8694a0e47fd5f9eddbe8be067601d5d2b2f45267da52",
   ".claude/skills/social/LICENSE": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
   ".claude/skills/social/SKILL.md": "1b2f92950fbb0ab47a117008bfbb4030eff13f6e7fc2e9e353e3f1142d5e14fc",
   ".claude/skills/social/references/carousel-frameworks.md": "e703aa530ec9f68cdf5b58e8e0d4d1a5cc3f22b9e2d3e3222f16a9763d423247",
@@ -172,9 +172,9 @@
   ".claude/skills/transkrypcja/SKILL.md": "688f42a2f66df0a636d2bf78bfb549ce7322b1b114b361443f57aa5e91353c42",
   ".env.przyklad": "6f37395330beb28969e1f49d72dba5579bb8e5990442681e4ef8fe0e1a7a98ca",
   "AGENTS.md": "5fafbafbbc9977be729e2865cdf9ec8476183650a4aa3db485f10682a849fcb6",
-  "CLAUDE.md": "b5ed9ff0b75a8f0de0ad43b18ebd410c33e11fd7063d590acad3a2f5ef5570e3",
+  "CLAUDE.md": "d4925d626923e6b70d2be7f034e7778e064562b16d1f09b302fdbe1aadae0469",
   "GEMINI.md": "ad3a06bfcff6e190b9afc7f1987b01eecad798b8584aa090b72994432433c95f",
-  "WERSJA.txt": "48ef058b3ee9728ccfa8a468754b09b68b3b4800983de4800ec136152a98b88f",
+  "WERSJA.txt": "57595354c79bdf686ae7947b2cc5f9a0e99a67bcc48a83ad0bcbf375eee32ff8",
   "davinci/CZYTAJ.txt": "c0992456f22d80b25ce2810bf4df4c60442c61a4bd76c34a6dd6f966f76e6ce1",
   "davinci/fusion/dzwiek_na_miejscu.py": "950170a0ad958426fd48b1789d6dc292850bce2ae8b7896c88be1389bd49b182",
   "davinci/fusion/efekty/Nada Ruch klipu.setting": "478f88c6981a9a4bacb131f670426d430818a48ef62860b6aaca7fb7dbc769a7",
@@ -269,7 +269,7 @@
   "narzedzia/lektor.py": "3d7b427b96f9f9c18d550ccaca7c76eedcf19365bdd150d180e16ba013d4acfb",
   "narzedzia/limity.py": "67c4ac74305304d92448c1378c2db0038c90bbd462dcd33adbf8acb34bf527cc",
   "narzedzia/marka.py": "1e4b7464e600d7b3788841de1eda1ae03fa13987a749be4f91b87da4c0025f09",
-  "narzedzia/mcp_studio.py": "d0de38f82a3a4299fa29c624f9da2e11420c1fdf91b110767afedf494204320e",
+  "narzedzia/mcp_studio.py": "f6cf612ee99d8339354de99d85b9d1beb5b3ab1d5afd2878dec193d19ff724b7",
   "narzedzia/miniatury.py": "26b6100af387d94028d20d3cff58c206f91e90fca6f4c13f16ec9fed8b51cd5e",
   "narzedzia/modele/CZYTAJ.txt": "8bcd118956e7bbd399585860c5bcf2fc59e34b8a5e3f2b93da534027ec7190e7",
   "narzedzia/modele/twarze_yunet.onnx": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
@@ -567,10 +567,8 @@
   "zasady/montaz.md": "4ca043f97fe3806c13678dab234295a5416fd5b69fcfaec2ecd8e0e71c2aaf59"
  },
  "zmiany": [
-  "Szablony reels (wszyscy klienci): twardy zakaz małych ramek. Liczy się wysokość okna z nagraniem: co najmniej 720 px (najlepiej 900–1250), szerokość dowolna (nie mniej niż połowa kadru), dwa ekrany w jednej rolce mają różne okna, a kadr od razu stawia głowę wysoko w oknie (z ramionami). Kontrola rolki mierzy to sama i takiej rolki nie wolno oddać",
-  "Szablony reels: białe pole nie stoi puste. Oprócz nagłówka jest podtytuł z tego, o czym prowadzący mówi dokładnie w czasie ekranu (3–9 słów z transkrypcji), a w razie potrzeby logo albo pasek w kolorach marki; najwyżej 4 elementy, w stylu marki. Kontrola mierzy puste pasy tła (najwyżej ok. 20% kadru)",
-  "Nowe zadanie: wybór muzyki (Epidemic Sound, Artlist) znowu działa i jest na wierzchu. Zniknął, bo pole „Muzyka” w Wytycznych miało tę samą nazwę wewnętrzną i przejmowało jego miejsce",
-  "Notatki klienta (marka.md i inne): agenci zmieniają je tylko pojedynczymi wpisami, nigdy nie zapisują całego pliku od nowa, żeby nie kasować uwag dopisanych w międzyczasie",
-  "Tablica zadań: pole poprawki na kafelku już nie mruga. Odświeżanie w tle czeka, aż skończysz pisać, więc kursor nie skacze, a zaznaczony tekst da się od razu usunąć"
+  "Rolki, aftermovie i jak-wzór nie kończą się już bez filmu. Agent zlecał grafiki animatorom w tle i kończył odpowiedź z „czekam, aż skończą”; po 10 minutach Claude Code przerywał animatorów i zadanie kończyło się bez MP4 (np. Bogmat rolka 59). Teraz agenci są wołani na pierwszym planie, a zadanie jest skończone dopiero ze złożonym MP4",
+  "Na wszelki wypadek Claude Code czeka na pomocników w tle do 90 minut zamiast 10",
+  "Gdy mimo to rolka skończy się bez MP4, Studio samo raz wznawia zadanie z poleceniem złożenia rolki. Jeśli i wtedy filmu nie ma, zadanie w Console ma stan błędu (a nie „gotowe”) z opisem, co odpisać"
  ]
 }
