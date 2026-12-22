@@ -1,9 +1,9 @@
 {
- "wersja": "19.97",
- "data": "2026-12-22 12:08",
- "plik": "silnik-19.97.zip",
- "sha256": "de8a675a0f0fe01af2c1a4788769eede84f60ba6a653436ff7148dd46e674f42",
- "rozmiar": 4253740,
+ "wersja": "19.98",
+ "data": "2026-12-22 12:21",
+ "plik": "silnik-19.98.zip",
+ "sha256": "e3592b99ccde51dcaebe4f121d9a88d1c20d9a2d08d85f4812806c60ae6e0ad0",
+ "rozmiar": 4256074,
  "apka_min": "1.0.0",
  "odciski": {
   "pip": "a0220103bb5453778c5c172beb5a6bea861242aba109e67ca718d191bab2a88d",
@@ -174,7 +174,7 @@
   "AGENTS.md": "5fafbafbbc9977be729e2865cdf9ec8476183650a4aa3db485f10682a849fcb6",
   "CLAUDE.md": "d4925d626923e6b70d2be7f034e7778e064562b16d1f09b302fdbe1aadae0469",
   "GEMINI.md": "ad3a06bfcff6e190b9afc7f1987b01eecad798b8584aa090b72994432433c95f",
-  "WERSJA.txt": "c5858e27c3c758264da367aa10145743dab51a344d0310ac42fdf2bf22b85c40",
+  "WERSJA.txt": "3b7e1ac876a4753bdd2641a994459379c632b4f6cd328c9b3e2b8c4f815e2c2b",
   "davinci/CZYTAJ.txt": "c0992456f22d80b25ce2810bf4df4c60442c61a4bd76c34a6dd6f966f76e6ce1",
   "davinci/fusion/dzwiek_na_miejscu.py": "950170a0ad958426fd48b1789d6dc292850bce2ae8b7896c88be1389bd49b182",
   "davinci/fusion/efekty/Nada Ruch klipu.setting": "478f88c6981a9a4bacb131f670426d430818a48ef62860b6aaca7fb7dbc769a7",
@@ -559,7 +559,7 @@
   "studio/fonty/outfit-latin-ext-wght-normal.woff2": "46ef61bf3ff76e84672e5f611d6fb5ba3f56d09e1f6f0c35e29d8533fd844009",
   "studio/fonty/outfit-latin-wght-normal.woff2": "45447a2b45991ea4e67ff0866444ca07fcf62c28dbfd5fa072ab76d3d0c46390",
   "studio/i18n/en.json": "045c93fe57565ef2bb9457b14b221c2fdf455617a09adef27a15afc92dd82fac",
-  "studio/studio.html": "337ef1b7e07fc523d55c76a3b2ea6dda465fe9c90febd3966651356997fe7d7e",
+  "studio/studio.html": "72b91a81af042003220c255dd02e3fd67bfc59d1bb01819a5aba679a85342a58",
   "zasady/animacje.md": "7dcf2c2ddcfeaa5ea054f0a01ecc00cdc662dd9357ac85839f767f5b7faec9c9",
   "zasady/dzwiek.md": "0c3ca06bbbf09b311c3c6331739c0b8c89edb7885c1ad4a02b2199c764a3bd10",
   "zasady/grafiki.md": "080a7804d867aea099e95cfd2bffc8d0f6ea4a9cc17f51a1836924e458b672b7",
@@ -567,7 +567,9 @@
   "zasady/montaz.md": "4ca043f97fe3806c13678dab234295a5416fd5b69fcfaec2ecd8e0e71c2aaf59"
  },
  "zmiany": [
-  "Gotowe rolki i aftermovie mają nazwę jak tytuł zadania zamiast „Rolka”: np. „Bogmat rolka 59.mp4”, „Bogmat rolka 59 - kwadrat.mp4”, przy kilku rolkach „<tytuł> 1.mp4”, „<tytuł> 2.mp4”. Stara wersja z dawną nazwą („Rolka 1.mp4”) przy poprawce idzie do „Poprzednie wersje”, nie zostaje obok nowej",
-  "Console: gdy logowanie Claude Code na PC wygaśnie, zadanie pokazuje polski opis zamiast angielskiego błędu i przycisk „Zaloguj Claude” (otwiera krok „Logowanie i mózgi” w apce). Taka sytuacja nie jest już brana za skończone zadanie ani za rolkę bez MP4"
+  "Nowe zadanie: pod przełącznikiem Filmy/Grafiki są teraz od razu na wierzchu „Skąd obraz” i „Foldery na komputerze” (rozwinięte). Kierunek designu i Wytyczne przeszły do „Więcej ustawień”",
+  "Tablica zadań: kolumna „Zamknięte” pokazuje 10 ostatnich zadań i przycisk „Więcej”. Otwiera on okno ze wszystkimi zamkniętymi zadaniami od najnowszych, z podziałem na miesiące i filtrami klientów, którzy mają zamknięte zadania",
+  "„Wykonaj” na kafelku zadania nie przerzuca już do Console: zostajesz na tablicy Zadań, a postęp widać na kafelku (i jak zwykle w Console)",
+  "Twoje skróty (programy, foldery, strony) są teraz na samej górze Zadań, z dodawaniem i edycją. Zakładka Dashboard jest ukryta; włączysz ją z powrotem w Ustawieniach → Zakładki"
  ]
 }
