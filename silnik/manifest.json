@@ -1,9 +1,9 @@
 {
- "wersja": "19.98",
- "data": "2026-12-22 12:21",
- "plik": "silnik-19.98.zip",
- "sha256": "e3592b99ccde51dcaebe4f121d9a88d1c20d9a2d08d85f4812806c60ae6e0ad0",
- "rozmiar": 4256074,
+ "wersja": "19.99",
+ "data": "2026-12-22 12:28",
+ "plik": "silnik-19.99.zip",
+ "sha256": "10e46f1bdb9d184048c29b0dba03441247dcd43a34562d7fd1dc2dff6d15d8e3",
+ "rozmiar": 4256664,
  "apka_min": "1.0.0",
  "odciski": {
   "pip": "a0220103bb5453778c5c172beb5a6bea861242aba109e67ca718d191bab2a88d",
@@ -174,7 +174,7 @@
   "AGENTS.md": "5fafbafbbc9977be729e2865cdf9ec8476183650a4aa3db485f10682a849fcb6",
   "CLAUDE.md": "d4925d626923e6b70d2be7f034e7778e064562b16d1f09b302fdbe1aadae0469",
   "GEMINI.md": "ad3a06bfcff6e190b9afc7f1987b01eecad798b8584aa090b72994432433c95f",
-  "WERSJA.txt": "3b7e1ac876a4753bdd2641a994459379c632b4f6cd328c9b3e2b8c4f815e2c2b",
+  "WERSJA.txt": "e13987230db16c1686573fcc86fb57e36cef3b00df7134b46f9da9d7afcc385f",
   "davinci/CZYTAJ.txt": "c0992456f22d80b25ce2810bf4df4c60442c61a4bd76c34a6dd6f966f76e6ce1",
   "davinci/fusion/dzwiek_na_miejscu.py": "950170a0ad958426fd48b1789d6dc292850bce2ae8b7896c88be1389bd49b182",
   "davinci/fusion/efekty/Nada Ruch klipu.setting": "478f88c6981a9a4bacb131f670426d430818a48ef62860b6aaca7fb7dbc769a7",
@@ -559,7 +559,7 @@
   "studio/fonty/outfit-latin-ext-wght-normal.woff2": "46ef61bf3ff76e84672e5f611d6fb5ba3f56d09e1f6f0c35e29d8533fd844009",
   "studio/fonty/outfit-latin-wght-normal.woff2": "45447a2b45991ea4e67ff0866444ca07fcf62c28dbfd5fa072ab76d3d0c46390",
   "studio/i18n/en.json": "045c93fe57565ef2bb9457b14b221c2fdf455617a09adef27a15afc92dd82fac",
-  "studio/studio.html": "72b91a81af042003220c255dd02e3fd67bfc59d1bb01819a5aba679a85342a58",
+  "studio/studio.html": "8b3ae81b0ca02204a80db829a2585fc82ab6162e6edd56d5d4cf7718fb043e36",
   "zasady/animacje.md": "7dcf2c2ddcfeaa5ea054f0a01ecc00cdc662dd9357ac85839f767f5b7faec9c9",
   "zasady/dzwiek.md": "0c3ca06bbbf09b311c3c6331739c0b8c89edb7885c1ad4a02b2199c764a3bd10",
   "zasady/grafiki.md": "080a7804d867aea099e95cfd2bffc8d0f6ea4a9cc17f51a1836924e458b672b7",
@@ -567,9 +567,8 @@
   "zasady/montaz.md": "4ca043f97fe3806c13678dab234295a5416fd5b69fcfaec2ecd8e0e71c2aaf59"
  },
  "zmiany": [
-  "Nowe zadanie: pod przełącznikiem Filmy/Grafiki są teraz od razu na wierzchu „Skąd obraz” i „Foldery na komputerze” (rozwinięte). Kierunek designu i Wytyczne przeszły do „Więcej ustawień”",
-  "Tablica zadań: kolumna „Zamknięte” pokazuje 10 ostatnich zadań i przycisk „Więcej”. Otwiera on okno ze wszystkimi zamkniętymi zadaniami od najnowszych, z podziałem na miesiące i filtrami klientów, którzy mają zamknięte zadania",
-  "„Wykonaj” na kafelku zadania nie przerzuca już do Console: zostajesz na tablicy Zadań, a postęp widać na kafelku (i jak zwykle w Console)",
-  "Twoje skróty (programy, foldery, strony) są teraz na samej górze Zadań, z dodawaniem i edycją. Zakładka Dashboard jest ukryta; włączysz ją z powrotem w Ustawieniach → Zakładki"
+  "Nic już nie przerzuca do Console samo: po „Wykonaj” (na kafelku, w narzędziach i gdzie indziej) zostajesz tam, gdzie jesteś",
+  "Zakładka Dashboard zniknęła z bocznego menu na stałe; Studio otwiera się na Zadaniach, a logo też prowadzi do Zadań. Skróty są na górze Zadań",
+  "Nowy kafelek profilu w bocznym menu: duże zdjęcie na prawie całą wysokość kafelka, imię obok i „Edytuj profil”; cały kafelek otwiera ustawienia profilu"
  ]
 }
