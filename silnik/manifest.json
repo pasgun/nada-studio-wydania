@@ -1,9 +1,9 @@
 {
- "wersja": "20.0",
- "data": "2026-12-22 12:34",
- "plik": "silnik-20.0.zip",
- "sha256": "8ea918210d39d8c6d7d7f5b80e85f92eeba288050706cc4970a27de6e40bf6ff",
- "rozmiar": 4257660,
+ "wersja": "20.1",
+ "data": "2026-12-22 14:33",
+ "plik": "silnik-20.1.zip",
+ "sha256": "b8282fd987bac4f73828e50e042e982e4d5dd316d6955edb337c1e817413c395",
+ "rozmiar": 4259082,
  "apka_min": "1.0.0",
  "odciski": {
   "pip": "a0220103bb5453778c5c172beb5a6bea861242aba109e67ca718d191bab2a88d",
@@ -158,7 +158,7 @@
   ".claude/skills/polecenie/SKILL.md": "4cc571da3fd70252e2186d384913c0b9c4c539bc6e6722a8a441964758cc4d24",
   ".claude/skills/reel-export/LICENSE": "ed17713237d18555a34c208bf0cb1ce347faa937731d509e265ce91be660e218",
   ".claude/skills/reel-export/SKILL.md": "82094b671e279a076e3799eae92b0ffa8d788680b074f25f6ea50874804fc368",
-  ".claude/skills/rolka/SKILL.md": "5d84e3d2168a4c9dbe675b84b286bce0bf307de14c77419571570b815c995719",
+  ".claude/skills/rolka/SKILL.md": "6be9c5fc192e9693409633e53f3187d8bfc19fb294ba53250980173691eae3f9",
   ".claude/skills/social/LICENSE": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
   ".claude/skills/social/SKILL.md": "1b2f92950fbb0ab47a117008bfbb4030eff13f6e7fc2e9e353e3f1142d5e14fc",
   ".claude/skills/social/references/carousel-frameworks.md": "e703aa530ec9f68cdf5b58e8e0d4d1a5cc3f22b9e2d3e3222f16a9763d423247",
@@ -174,7 +174,7 @@
   "AGENTS.md": "5fafbafbbc9977be729e2865cdf9ec8476183650a4aa3db485f10682a849fcb6",
   "CLAUDE.md": "d4925d626923e6b70d2be7f034e7778e064562b16d1f09b302fdbe1aadae0469",
   "GEMINI.md": "ad3a06bfcff6e190b9afc7f1987b01eecad798b8584aa090b72994432433c95f",
-  "WERSJA.txt": "7cabc23b60a076fb73e407e474f69bd1f4e1287d700abe0408963f141d8a50c6",
+  "WERSJA.txt": "22e72b17df98d714fd31e3da5359b66f8beb4c9333d28283daefbe849dd2fe31",
   "davinci/CZYTAJ.txt": "c0992456f22d80b25ce2810bf4df4c60442c61a4bd76c34a6dd6f966f76e6ce1",
   "davinci/fusion/dzwiek_na_miejscu.py": "950170a0ad958426fd48b1789d6dc292850bce2ae8b7896c88be1389bd49b182",
   "davinci/fusion/efekty/Nada Ruch klipu.setting": "478f88c6981a9a4bacb131f670426d430818a48ef62860b6aaca7fb7dbc769a7",
@@ -295,7 +295,7 @@
   "narzedzia/pobierz.py": "1e493d30cf0dc47c6009bc2afabaeaa6e48753c13e809404833a2e69e075bbcd",
   "narzedzia/podcast.py": "013bce57eeb7b9c66031146a8cecb2e492f299e56657470a344fb59cebaa73b7",
   "narzedzia/podcast_odcinek.py": "eced23617b4976cba27e398f50dc9144ed6bb47ca5bad381bb06ce799c9b75de",
-  "narzedzia/porzadek.py": "ff7be03cf3a6d6e7d84548edf463d2001a1aa15911771aa241fd7f7fa2a2e145",
+  "narzedzia/porzadek.py": "e1cc2f6f11ceb5a3d5a441a6b039bec1d9e6ea80e7e9215c68c1e3eef7a778b4",
   "narzedzia/postep.py": "24b4781e6a1c867ab8b21f36264ff56a21cf04107a4ac5ea45793650c9dc0850",
   "narzedzia/premiere.py": "f2dca88a2588a201dd68ad86f729eb8073845f75026b8bc02c147e33e1d99fe6",
   "narzedzia/prompty/wpadki.md": "25b75898afd8daa65fafab79f83c53dbe674bcc391693513dff9ade1049aa0b7",
@@ -536,7 +536,7 @@
   "narzedzia/szablony.py": "cc703e8272f7a008f15d87764ea2a7a0424ad07df1eaa1bb730264ad067dd92a",
   "narzedzia/tlumacz.py": "3b4707ddf34e48194cd613af7148be4e591a19cfefb4036bfdd88b5409804d1e",
   "narzedzia/transkrypcja.py": "c6ea5a76dee593724b82bfee1af2e1e6704b5c63cb61ff81e33dc204ea202cae",
-  "narzedzia/uklad.py": "ee7b102843c23e5921409e06635f47c3e11bc5020d0ebc6a075dd6a371efb826",
+  "narzedzia/uklad.py": "0955cc807b8ca02a4408da30c4d82d520eeab0e016d4ba895ecf66df93c27d9b",
   "narzedzia/uklad_przenies.py": "47f5034f0fa212fa5e36c5ed2bfb3f1b1623fa21c29654129fd37d5fd72f2ba6",
   "narzedzia/uruchom.py": "6f588bfb1eefbaed9f3c52bf8e80dc12e8b86d43d1533a5e42cfa0eedadfa2ae",
   "narzedzia/w_tle.py": "23bd621ad8a3a71973f13fe92f7fe35efda32e8ce1d8181c219ddd7b7635faa4",
@@ -559,7 +559,7 @@
   "studio/fonty/outfit-latin-ext-wght-normal.woff2": "46ef61bf3ff76e84672e5f611d6fb5ba3f56d09e1f6f0c35e29d8533fd844009",
   "studio/fonty/outfit-latin-wght-normal.woff2": "45447a2b45991ea4e67ff0866444ca07fcf62c28dbfd5fa072ab76d3d0c46390",
   "studio/i18n/en.json": "045c93fe57565ef2bb9457b14b221c2fdf455617a09adef27a15afc92dd82fac",
-  "studio/studio.html": "328977b334ddae22b766f9892e338e6da1b06674ddcc09e1c49091aae96d69f8",
+  "studio/studio.html": "3268d897ed76b56f6fd13191407d48ed5785c6e722b48ed2f92b5a0f047632c9",
   "zasady/animacje.md": "7dcf2c2ddcfeaa5ea054f0a01ecc00cdc662dd9357ac85839f767f5b7faec9c9",
   "zasady/dzwiek.md": "0c3ca06bbbf09b311c3c6331739c0b8c89edb7885c1ad4a02b2199c764a3bd10",
   "zasady/grafiki.md": "080a7804d867aea099e95cfd2bffc8d0f6ea4a9cc17f51a1836924e458b672b7",
@@ -567,6 +567,8 @@
   "zasady/montaz.md": "4ca043f97fe3806c13678dab234295a5416fd5b69fcfaec2ecd8e0e71c2aaf59"
  },
  "zmiany": [
-  "Klienci: na każdej karcie klienta jest ikona oka, która chowa klienta (np. gdy współpraca jest wstrzymana). Ukryty klient znika z zakładki Klienci i z wyboru klienta w nowym zadaniu; jego zadania, pliki i notatki zostają. Przywracasz go w Ustawieniach → Ukryci klienci"
+  "Nazwy gotowych rolek: porządek nadaje tytuł zadania także wtedy, gdy agent sam nazwał film „Rolka 1.mp4” (tak było w Bogmat_Rolki_62). Tytuł bierze z zadania ze Studio, a nie z nazwy folderu (folder założony przy wrzucaniu nagrań nazywał się „nagrania 22.12”)",
+  "Rolka Bogmat_rolki_63: na wierzch trafiała robocza wersja bez grafik (r1/baza/rolka.mp4). Robocze foldery (baza, kontrola, podglądy) nie są już brane za gotowy plik, a gdy dwa pliki dostałyby tę samą nazwę, na wierzch idzie najnowszy",
+  "Zadania: większe skróty do programów; pasek z filtrem klientów nad tablicą jest ukryty (włączysz go w Ustawieniach → Zakładki)"
  ]
 }
